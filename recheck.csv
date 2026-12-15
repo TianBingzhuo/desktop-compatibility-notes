@@ -1,0 +1,13 @@
+case,method,observation_point,run_date,os_build,architecture,toolchain,sdk,observed,status,limits
+count,ordinary_invalid,after_rollback,,,,,,,,
+count,ordinary_valid,separate_context,,,,,,,,
+count,batch,loaded_before_merge,,,,,,,,
+count,batch,new_context,,,,,,,,
+count,batch,loaded_after_merge,,,,,,,,
+count,control,unchanged_row,,,,,,,,
+state,same_identity,edited_values,,,,,,,,
+state,new_identity,recreated_values,,,,,,,,
+wrapper,dictionary,distinct_payloads_after_reopen,,,,,,,,
+wrapper,incremental,distinct_payloads_after_reopen,,,,,,,,
+document,same_process,original_rows_after_reopen,,,,,,,,
+migration,separate_processes,old_and_new_fields_after_migration,,,,,,,,
