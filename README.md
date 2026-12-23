@@ -1,5 +1,7 @@
 # After the write, who sees the change?
 
+> **Licence change · MITNC-1.0**  This release introduces MITNC-1.0 for the original wording of the research notes and protectable layout of the retest worksheet. This change excludes facts, APIs, linked sources and third-party material. [Licence](LICENSE) · [Scope](LICENSE_SCOPE.md)
+
 **Five observations from a single macOS test session** · [中文](README.zh-CN.md) · [Retest worksheet](recheck.csv)
 
 A stored number changed from 1 to −1. One reader still showed 1. A second reader showed −1. Both were looking at the same record.
