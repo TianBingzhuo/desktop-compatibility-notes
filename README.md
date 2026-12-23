@@ -39,3 +39,7 @@ The document and migration examples deliberately differ in scope. A new object i
 - For a retest, fill in one copy of the [blank worksheet](recheck.csv) per environment. Record what you actually saw, including skipped checks. Use synthetic values and general platform details. Omit device identifiers, account data and machine paths.
 - Independent, AI-assisted research notes based on a prior test record. The experiment descriptions are intended for independent reconstruction. Original logs, native probes, SDK materials and third-party samples are excluded. No affiliation with or endorsement by Apple is claimed.
 - **Archival snapshot.** There is no commitment to updates, issue response or support for later releases.
+
+## Maintenance and contributions
+
+This is an archival snapshot. The maintainer has limited time and may use AI tools to edit or reorganize the notes. Corrections, reproduction steps and anonymized observations are welcome as issues or pull requests. The maintainer will review them as time permits.
